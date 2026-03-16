@@ -26,7 +26,7 @@
     "push:key": "wrangler secret put OPENAI_API_KEY"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^12.6.12",
+    "@astrojs/cloudflare": "^13.1.1",
     "@astrojs/rss": "^4.0.15",
     "@astrojs/sitemap": "^3.7.0",
     "@astrolib/analytics": "^0.6.1",
